@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookup.vn</title>
+  <header class="header">
+  <a href="index.html" class="back-btn">← Quay lại</a>
+  <h1>📘 Bookup.vn</h1>
+</header>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f6f8fb;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* ==== Header ==== */
+    .header {
+      background: linear-gradient(to right, #f79d00, #00c4cc);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 12px 20px;
+      gap: 20px;
+    }
+
+    .header h1 {
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    .back-btn {
+      background: white;
+      color: #0099cc;
+      padding: 8px 16px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #eaf8ff;
+    }
+
+    /* ==== Book Info Section ==== */
+    .book-section {
+      display: flex;
+      justify-content: center;
+      margin: 40px auto;
+    }
+
+    .book-container {
+      background: #fff;
+      width: 80%;
+      display: flex;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+    }
+
+    .book-cover {
+      width: 250px;
+      height: 340px;
+      border-radius: 15px;
+      margin-right: 40px;
+      object-fit: cover;
+    }
+
+    .book-info h2 {
+      color: #ff7e5f;
+      font-size: 1.8rem;
+    }
+
+    .book-info span {
+      color: #ff6b00;
+    }
+
+    .book-info p {
+      margin: 6px 0;
+    }
+
+    .book-desc {
+      margin-top: 10px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 25px;
+      border: none;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+
+    .read {
+      background: linear-gradient(90deg, #ff7e5f, #ffb88c);
+    }
+
+    .buy {
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+
+    /* ==== Mục lục & Review ==== */
+    .content-section {
+      width: 80%;
+      margin: 0 auto 40px auto;
+    }
+
+    .content-box {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .content-box h3 {
+      color: #00aaff;
+      margin-bottom: 15px;
+    }
+
+    .content-box ul {
+      list-style: none;
+    }
+
+    .content-box li {
+      background: #f5f9ff;
+      border-left: 4px solid #ff7e5f;
+      padding: 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+
+    /* ==== Phần đọc sách ==== */
+    #doc-sach {
+      width: 80%;
+      margin: 60px auto;
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    #doc-sach h2 {
+      color: #ff6b00;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    #doc-sach p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    /* ==== Footer ==== */
+    .footer {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      background: linear-gradient(to right, #00c4cc, #f9a825);
+      color: white;
+      padding: 40px 10%;
+    }
+
+    .footer-section h4 {
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+    }
+
+    .footer-section a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .footer-section a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      background: linear-gradient(to right, #00c6ff, #0fbd4b);
+      text-align: center;
+      color: white;
+      padding: 12px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+ 
+
+  <!-- Giới thiệu sách -->
+  <section class="book-section">
+    <div class="book-container">
+      <img src="ss10.jpg" alt="Tuổi Trẻ Đáng Giá Bao Nhiêu" class="book-cover" />
+      <div class="book-info">
+        <h2><span>Tuổi Trẻ Đáng Giá Bao Nhiêu</span></h2>
+        <p><strong>Tác giả:</strong>Rosie Nguyễn</p>
+        <p><strong>Thể loại:</strong> Phát triển bản thân, truyền cảm hứng sống</p>
+        <p><strong>Năm xuất bản:</strong> 2016</p>
+        <p class="book-desc">
+          <strong>Mô tả:</strong> “Tuổi Trẻ Đáng Giá Bao Nhiêu” là cuốn sách dành cho những người trẻ đang loay hoay tìm hướng đi trong cuộc sống. Rosie Nguyễn chia sẻ những trải nghiệm thật về học tập,
+           làm việc, du lịch và hành trình khám phá bản thân, giúp người đọc hiểu giá trị của tuổi trẻ và sống hết mình với nó.
+        <div class="buttons">
+          <button class="btn read" onclick="scrollToDoc()">📖 Bắt đầu đọc</button>
+          <button class="btn buy">🛒 Mua sách</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mục lục + Review -->
+  <section class="content-section">
+    <div class="content-box">
+      <h3>📑 Mục lục</h3>
+      <ul>
+        <li>Học – để hiểu mình và thế giới</li>
+        <li>Làm – để trưởng thành và cống hiến</li>
+        <li>Đi – để mở rộng giới hạn</li>
+        <li>Đọc – để khai sáng tâm hồn</li>
+        <li>Sống – để tuổi trẻ không trôi qua vô ích</li>
+      </ul>
+    </div>
+
+    <div class="content-box">
+      <h3>⭐ Review sách</h3>
+     
+      <p>
+         <strong>“Tuổi Trẻ Đáng Giá Bao Nhiêu”</strong> là <strong> một cuốn sách giản dị, gần gũi nhưng đầy cảm hứng, giúp người trẻ dám sống khác, dám theo đuổi đam mê và tự tin với lựa chọn của mình. 
+            </strong> Đây là cuốn sách khiến nhiều người đọc xong phải tự hỏi: Mình đã thật sự sống trọn vẹn tuổi trẻ chưa?
+      </p>
+    </div>
+  </section>
+
+  <!-- Phần đọc sách -->
+  <section id="doc-sach">
+    <h2>📖 Tuổi Trẻ Đáng Giá Bao Nhiêu</h2>
+    <p>
+      “Tuổi trẻ giống như một cơn mưa rào, dù bị cảm lạnh ta vẫn muốn tắm thêm lần nữa.
+Đừng chờ đến khi có tất cả mới bắt đầu, vì bắt đầu mới là cách để có tất cả.
+Mỗi ngày trôi qua đều là cơ hội để sống khác đi.
+    </p>
+    <p>
+      Thời gian không đợi ai, nên đừng lãng phí nó vào những điều vô nghĩa.
+Tuổi trẻ chỉ đến một lần, và đáng giá hơn bạn tưởng.”
+    </p>
+    
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-section about">
+      <h4>Về Bookup</h4>
+      <p>Cộng đồng đọc sách miễn phí — chia sẻ tri thức, kết nối đam mê.</p>
+    </div>
+
+    <div class="footer-section category">
+      <h4>Danh mục</h4>
+      <ul>
+        <li><a href="#">Văn học</a></li>
+        <li><a href="#">Kinh tế</a></li>
+        <li><a href="#">Thiếu nhi</a></li>
+        <li><a href="#">Kỹ năng sống</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h4>Liên hệ</h4>
+      <ul>
+        <li>Email: Ngdinhvan277.com</li>
+        <li>Facebook: fb.com/bookup.vn</li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    © 2025 <strong>Bookup.vn</strong> — Thiết kế bởi NgdinhVan PVP
+  </div>
+
+  <script>
+    function scrollToDoc() {
+      document.getElementById("doc-sach").scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>

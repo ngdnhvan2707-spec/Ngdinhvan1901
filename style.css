@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 8%;
+  background: linear-gradient(to right, #f7981d, #00c4cc);
+  color: white;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== DROPDOWN MENU ===== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  min-width: 160px;
+  overflow: hidden;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 20px;
+  color: #333;
+}
+
+.dropdown-menu li a:hover {
+  background: #f6f6f6;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  background: #c4c4c4;
+  padding: 80px 10%;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero p {
+  margin: 12px 0 20px;
+  font-size: 18px;
+}
+
+.hero input {
+  width: 350px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== FEATURED BOOKS ===== */
+.featured {
+  padding: 50px 8%;
+}
+
+.featured h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #ff6600;
+}
+
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.book-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+  width: 220px;
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.book-card button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(to right, #00c4cc, #f7981d);
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== DROPDOWN BUTTON (Mục lục thể loại) ===== */
+.dropdown2 {
+  text-align: right;
+  margin-top: 30px;
+}
+
+.dropdown-btn {
+  background: linear-gradient(to right, #00c4cc, #f7981d);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dropdown-menu2 {
+  display: none;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-top: 10px;
+  padding: 10px 0;
+}
+
+.dropdown-menu2 li a {
+  display: block;
+  padding: 8px 20px;
+  color: #333;
+}
+
+.dropdown-menu2 li a:hover {
+  background: #f5f5f5;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: linear-gradient(to right, #00c4cc, #f7981d);
+  color: white;
+  padding: 40px 10%;
+  font-size: 15px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.5);
+  text-align: center;
+  margin-top: 15px;
+  padding-top: 10px;
+  font-size: 13px;
+}
+
+/* ===== REVIEW SECTION ===== */
+.reviews {
+  padding: 60px 8%;
+  background: #f8f9fa;
+}
+
+.reviews h2 {
+  font-size: 26px;
+  color: #ff6600;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.review-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.review-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: 320px;
+}
+
+.review-card h3 {
+  color: #00c4cc;
+  margin-bottom: 10px;
+}
+
+.review-card p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.review-card span {
+  display: block;
+  text-align: right;
+  color: #777;
+  font-size: 14px;
+}
+  
+
+/* ===== TRANG CHI TIẾT SÁCH ===== */
+.book-detail {
+  padding: 80px 10%;
+  background: #fafafa;
+}
+
+.book-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.book-container img {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.book-info {
+  max-width: 600px;
+}
+
+.book-info h1 {
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.book-info h3 {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.book-info p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.book-info button {
+  background: linear-gradient(to right, #00c4cc, #ffa726);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-info button:hover {
+  opacity: 0.9;
+}
+
+
+/* === Định dạng lại phần footer Danh mục cho giống thanh thể loại === */
+.footer-section h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+  text-transform: none;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin: 6px 0;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #ffe082;
+  padding-left: 6px;
+}
